@@ -1,5 +1,3 @@
-# InstantView guide
-
 ## Overview
 The `InstantView` script enhances website navigation by prefetching the content of links and loading the new page content after a user clicks a link. This approach significantly reduces perceived page load times. However, because `InstantView` dynamically replaces the DOM (specifically the `<body>` element) and manages scripts, certain JavaScript features or DOM-dependent functionalities (e.g., image loading, event listeners, or third-party scripts) may not behave as expected after a page transition.
 
