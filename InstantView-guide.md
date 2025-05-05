@@ -131,4 +131,4 @@ If the above solutions do not resolve your issue, please provide the following d
 - Any console errors or logs from the `InstantView` events.
 - A link to a reproducible example, if possible.
 
-Please feel free to contact me at https//:stevehoang.com with these details for further assistance.
+Please feel free to contact me at [stevehoang.com](https://stevehoang.com) with these details for further assistance.
